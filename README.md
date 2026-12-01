@@ -1,6 +1,6 @@
 # Olist E-Commerce Analytics
 
-An analysis of the Brazilian E-Commerce Public Dataset by Olist using using PostgreSQL, Python and Power BI.
+An analysis of the Brazilian E-Commerce Public Dataset by Olist using PostgreSQL, Python and Power BI.
 
 **Business question:** what drove sales on the marketplace, how do customers buy,
 and where could the business improve?
@@ -38,7 +38,7 @@ and where could the business improve?
 ![Sales](visuals/dashboard_sales.png)
 ![Products and customers](visuals/dashboard_products.png)
 ![Delivery](visuals/dashboard_delivery.png)
-![View the dashboard as a PDF](visuals/Olist%20Dashboard.pdf)
+[View the dashboard as a PDF](visuals/Olist%20Dashboard.pdf)
 
 ## Project structure
 
